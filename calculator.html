@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Calculator</title>
+  </head>
+
+  <body>
+    <div class="outer">
+        <p>Find your Solution</p>
+      <input type="text" class="input-box" placeholder="Enter">
+      <div class="button-grp">
+        <button onclick="buttonclick('%')">%</button>
+        <button onclick="buttonclear()">Clr</button>
+        <button onclick="buttondelete()">Del</button>
+        <button onclick="buttonclick('/')">/</button>
+      </div>
+      <div class="button-grp">
+        <button onclick="buttonclick('1')">1</button>
+        <button onclick="buttonclick('2')">2</button>
+        <button onclick="buttonclick('3')">3</button>
+        <button onclick="buttonclick('+')">+</button>
+      </div>
+      <div class="button-grp">
+        <button onclick="buttonclick('4')">4</button>
+        <button onclick="buttonclick('5')">5</button>
+        <button onclick="buttonclick('6')">6</button>
+        <button onclick="buttonclick('-')">-</button>
+      </div>
+      <div class="button-grp">
+        <button onclick="buttonclick('7')">7</button>
+        <button onclick="buttonclick('8')">8</button>
+        <button onclick="buttonclick('9')">9</button>
+        <button onclick="buttonclick('*')">*</button>
+      </div>
+      <div class="button-grp">
+        <button onclick="buttonclick('.')">.</button>
+        <button onclick="buttonclick('00')">00</button>
+        <button onclick="buttonclick('0')">0</button>
+        <button onclick="buttonequal()" class="equal-to">=</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
